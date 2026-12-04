@@ -1,0 +1,33 @@
+/* DEVELOPER: Arman Satani, IS117-003, Fall 2026 */
+body {
+  color: #213632;
+  background: #faf9f4;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+.container { max-width: 1080px; }
+a { color: #146252; }
+.brand, h1, h2, h3 { font-family: Georgia, serif; }
+.brand { color: #193b34; font-size: 1.7rem; text-decoration: none; }
+h1 { font-size: 3rem; }
+h2 { font-size: 1.7rem; margin-bottom: 1rem; }
+h3 { font-size: 1.35rem; }
+.hero { background: #deebe4; }
+.hero img { width: 100%; display: block; }
+.btn { margin-bottom: 0.25rem; }
+.card-img-top { height: 150px; object-fit: cover; }
+.card-body a { text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.page-title { padding: 1rem; border-left: 5px solid #347362; background: #deebe4; margin-bottom: 2rem; }
+.side { float: left; width: 30%; background: #eef1e9; padding: 1.4rem; overflow-wrap: anywhere; }
+.side li { margin-bottom: 0.6rem; }
+.story { float: right; width: 66%; }
+.story h2 { margin-top: 1rem; }
+.contact-form { float: left; margin-right: 4%; }
+label { margin: 0.8rem 0 0.3rem; }
+footer { background: #193b34; color: white; }
+footer a { color: white; margin-left: 0.6rem; }
+@media (max-width: 767px) {
+  h1 { font-size: 2.2rem; }
+  .story, .side { float: none; width: 100%; margin: 0 0 1.5rem; }
+  .hero img { max-height: 240px; object-fit: cover; }
+}

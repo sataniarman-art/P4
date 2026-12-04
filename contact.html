@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<!-- DEVELOPER: Arman Satani, IS117-003, Fall 2026 -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Me | Arman Satani</title>
+    <link rel="stylesheet" href="Styles/bootstrap.min.css">
+    <link rel="stylesheet" href="Styles/main.css">
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <header>
+      <div class="container py-3 d-flex justify-content-between align-items-center gap-2">
+        <div>
+          <a class="brand" href="index.html">Arman Satani</a>
+          <br>Enterprise AI &amp; UI/UX design</div>
+        <a class="btn btn-dark" href="contact.html">Contact Me</a>
+      </div>
+      <nav class="navbar navbar-expand-md bg-dark" data-bs-theme="dark" aria-label="Main navigation">
+        <div class="container">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle menu">Menu</button>
+          <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav gap-md-3">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item dropdown">
+                <button class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Projects</button>
+                <ul class="dropdown-menu">
+                  <li>
+                    <a class="dropdown-item" href="projects.html">All projects</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="archives.html">Virtual Archives</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="hedgedog.html">Project Hedgedog</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="endive.html">Endive Infotech</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="skills.html">Skills</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="experience.html">Experience</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="container py-4">
+      <h1 class="page-title">Contact Me</h1>
+      <div class="clearfix">
+        <section class="story contact-form">
+          <p>Have an internship or project in mind? This form opens a draft in your email app for you to review and send.</p>
+          <form action="mailto:sataniarman@gmail.com" method="post" enctype="text/plain">
+            <label for="name">Name (required)</label>
+            <input class="form-control" id="name" name="name" type="text" required>
+            <label for="email">Email address (required)</label>
+            <input class="form-control" id="email" name="email" type="email" required>
+            <label for="subject">Subject (required)</label>
+            <input class="form-control" id="subject" name="subject" type="text" required>
+            <label for="message">Message (required)</label>
+            <textarea id="message" name="message" class="form-control" rows="5" required>
+            </textarea>
+            <label for="reason">Reason for contact</label>
+            <select class="form-select" id="reason" name="reason">
+              <option>General question</option>
+              <option>Internship</option>
+              <option>Collaboration</option>
+            </select>
+            <button class="btn btn-dark mt-3" type="submit">Open email draft</button>
+            <button class="btn btn-outline-dark mt-3" type="reset">Clear form</button>
+          </form>
+        </section>
+        <aside class="side">
+          <h2>Other ways to reach me</h2>
+          <p>Email<br>
+            <a href="mailto:sataniarman@gmail.com">sataniarman@gmail.com</a>
+          </p>
+          <p>Phone<br>
+            <a href="tel:+17324668177">(732) 466-8177</a>
+          </p>
+          <p>
+            <a href="https://www.linkedin.com/in/arman-satani/">LinkedIn</a> &middot; <a href="https://github.com/sataniarman-art">GitHub</a>
+          </p>
+          <a class="btn btn-outline-dark" href="Documents/Arman-Satani-Resume.pdf" download>Download resume (PDF)</a>
+        </aside>
+      </div>
+    </main>
+    <footer class="mt-auto py-3">
+      <div class="container">© 2026 Arman Satani. All rights reserved. <a href="policies.html#terms">Terms of use</a> · <a href="policies.html#privacy">Privacy statement</a>
+      </div>
+    </footer>
+    <script src="Scripts/bootstrap.bundle.min.js">
+    </script>
+  </body>
+</html>
